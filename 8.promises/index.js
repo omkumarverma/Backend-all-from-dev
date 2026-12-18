@@ -44,7 +44,7 @@ function delayFn(time) {
 }
 
 console.log("promish lecture start.");
-delayFn(3000).then(() =>
+delayFn(5000).then(() =>
   console.log("me aa gaya 3 second bad  promish resolved .."),
 );
 console.log("end ruko avi promis pending hai 3 second kaa wait.");
